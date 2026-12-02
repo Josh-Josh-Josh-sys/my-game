@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>11/11測試版</title>
+    <title>11/29測試版</title>
+    <img id="sourceImg" src="./Image/うんちハニワ.png" alt="player" hidden>
     <style>
         body {
             margin: 0;
@@ -13,18 +14,18 @@
             align-items: center;
             justify-content: center;
             min-height: 100vh;
-            background-color: #2c3e50;
+            background-color: #34495e;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             color: white;
             overflow: hidden; /* 防止滑動畫面 */
         }
         #gameCanvas {
-            background-color: #ecf0f1;
+            background-color: #34495e;
             box-shadow: 0 10px 30px rgba(0,0,0,0.5);
             border-radius: 8px;
         }
         .instructions {
-            margin-top: 15px;<script src="main.js"></script>
+            margin-top: 15px;
             text-align: center;
             font-size: 14px;
             color: #bdc3c7;
@@ -32,9 +33,7 @@
     </style>
 </head>
 <body>
-    <button id="fsBtn">全螢幕</button>
-    <!-- 遊戲畫布 -->
-    <canvas id="gameCanvas" width="window.innerWidth" height="window.innerHeight"></canvas>
+    <canvas id="gameCanvas" width="300" height="300"></canvas>
     <script src="game.js"></script>
 </body>
 </html>
