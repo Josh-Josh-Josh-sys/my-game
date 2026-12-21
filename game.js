@@ -259,7 +259,7 @@ pushpic();
 
 /*~~~~~~~~~~~~~~~~~~~箱子~~~~~~~~~~~~~~~~~~~~*/
 class Box{
-    constructor(bc,br,bt,bd = 150){
+    constructor(bc,br,bt,bd = 105){
         this.bT = 180;
         this.bc = bc;
         this.br = br;
